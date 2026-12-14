@@ -338,11 +338,13 @@
   footer::before{content:"✓";display:block;color:var(--orange);font-weight:900;font-size:1.3em;margin-bottom:.3em;opacity:.8}
   .footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.5em;margin:.9em 0 .2em}
   .footer-links a{
-    color:var(--navy);text-decoration:none;font-weight:700;
-    border:1.5px solid var(--line-strong);border-radius:999px;padding:.35em 1em;background:var(--card);
-    transition:transform .15s ease,border-color .15s ease,color .15s ease;
+    color:var(--text);text-decoration:none;font-weight:700;
+    border:1.5px solid var(--orange);border-radius:999px;padding:.35em 1em;background:var(--card-2);
+    box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease,color .15s ease,background .15s ease;
   }
-  .footer-links a:hover{transform:translateY(-1px);border-color:var(--orange);color:var(--orange)}
+  .footer-links a:hover{transform:translateY(-1px);border-color:var(--orange);background:var(--amber-bg);color:var(--amber)}
+  .footer-links a:focus-visible{outline:none;box-shadow:var(--focus)}
 
   @media (max-width:600px){
     header{padding:1.2em 1em 1.7em}
