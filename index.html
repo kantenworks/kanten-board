@@ -336,6 +336,13 @@
   #undo-bar button{background:linear-gradient(135deg,var(--orange),var(--orange-2));white-space:nowrap}
   footer{max-width:860px;margin:0 auto;padding:.4em 1.2em 2.4em;color:var(--muted);font-size:.82em;text-align:center}
   footer::before{content:"✓";display:block;color:var(--orange);font-weight:900;font-size:1.3em;margin-bottom:.3em;opacity:.8}
+  .footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.5em;margin:.9em 0 .2em}
+  .footer-links a{
+    color:var(--navy);text-decoration:none;font-weight:700;
+    border:1.5px solid var(--line-strong);border-radius:999px;padding:.35em 1em;background:var(--card);
+    transition:transform .15s ease,border-color .15s ease,color .15s ease;
+  }
+  .footer-links a:hover{transform:translateY(-1px);border-color:var(--orange);color:var(--orange)}
 
   @media (max-width:600px){
     header{padding:1.2em 1em 1.7em}
@@ -508,6 +515,12 @@
 <div id="undo-bar" class="hidden"><span>タスクを削除しました。</span><button id="undo-btn" type="button">元に戻す</button></div>
 <footer>
   <p>観点ボード（Kanten Board）by Kanten Works。サンプル／研修用アプリです。データとAPIキーは利用者のブラウザ内にのみ保存されます。JSONファイルへの書き出しにはAPIキーは含まれません。AI作成・AI提案を使う場合、入力した自由文やタスクのタイトルがGoogleのGemini APIへ送信されます。</p>
+  <p>Kanten Worksの記事はこちら</p>
+  <nav class="footer-links" aria-label="Kanten Worksの記事">
+    <a href="https://note.com/kantenworks" target="_blank" rel="noopener noreferrer">note</a>
+    <a href="https://zenn.dev/kantenworks" target="_blank" rel="noopener noreferrer">Zenn</a>
+    <a href="https://qiita.com/kantenworks" target="_blank" rel="noopener noreferrer">Qiita</a>
+  </nav>
 </footer>
 
 <script>
